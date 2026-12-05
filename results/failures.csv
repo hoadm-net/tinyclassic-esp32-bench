@@ -1,0 +1,87 @@
+stage,profile,dataset,model,tool,status,agreement,detail,cause,litpools_status,evidence
+convert,,occupancy,xgb,micromlgen,convert_error,,ZeroDivisionError: integer modulo by zero,micromlgen_xgb_binary,,meta.json error
+convert,,smoke,xgb,micromlgen,convert_error,,ZeroDivisionError: integer modulo by zero,micromlgen_xgb_binary,,meta.json error
+host,,har,svc,m2cgen,compile_error,,compile timeout after 1800s,m2cgen_svc_source_size,,host_check.csv detail
+host,,har,svc,m2cgen_float,compile_error,,compile timeout after 1800s,m2cgen_svc_source_size,,host_check.csv detail
+agreement,,gasdrift,gnb,emlearn,mismatch,0.9482126489459212,226 of 4364 samples,emlearn_gnb_q16_overflow,,pilot/gnb_emlearn_q16.py (emulation within 0.6 points of host agreement)
+agreement,,gasdrift,gnb,micromlgen,mismatch,0.1574243813015582,3677 of 4364 samples,micromlgen_gnb_formula,,pilot/host_mismatch_emulation.py
+agreement,,gasdrift,rf10,emlearn,mismatch,0.9440879926672777,244 of 4364 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,gasdrift,rf10,micromlgen,mismatch,0.9440879926672777,244 of 4364 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,gasdrift,rf50,emlearn,mismatch,0.9702108157653528,130 of 4364 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,gasdrift,rf50,micromlgen,mismatch,0.9702108157653528,130 of 4364 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,har,gnb,emlearn,mismatch,0.5890736342042755,1211 of 2947 samples,emlearn_gnb_q16_overflow,,pilot/gnb_emlearn_q16.py (emulation within 0.6 points of host agreement)
+agreement,,har,gnb,micromlgen,mismatch,0.5561588055649813,1308 of 2947 samples,micromlgen_gnb_formula,,pilot/host_mismatch_emulation.py
+agreement,,har,rf10,emlearn,mismatch,0.9840515778758059,47 of 2947 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,har,rf10,micromlgen,mismatch,0.9840515778758059,47 of 2947 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,har,rf50,emlearn,mismatch,0.991856124872752,24 of 2947 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,har,rf50,micromlgen,mismatch,0.991856124872752,24 of 2947 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,har,xgb,m2cgen,mismatch,0.9823549372242959,52 of 2947 samples,xgb_threshold_ties,,pilot/xgboost_threshold_ties.py
+agreement,,har,xgb,micromlgen,mismatch,0.9823549372242959,52 of 2947 samples,xgb_threshold_ties,,pilot/xgboost_threshold_ties.py
+agreement,,occupancy,dt10,emlearn,mismatch,0.999919465249255,1 of 12417 samples,emlearn_threshold_6_decimals,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,dt5,emlearn,mismatch,0.999919465249255,1 of 12417 samples,emlearn_threshold_6_decimals,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,gnb,emlearn,mismatch,0.9982282354836112,22 of 12417 samples,emlearn_gnb_q16_overflow,,pilot/gnb_emlearn_q16.py (emulation within 0.6 points of host agreement)
+agreement,,occupancy,gnb,micromlgen,mismatch,0.9598936941290167,498 of 12417 samples,micromlgen_gnb_formula,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,rf10,emlearn,mismatch,0.990899573165821,113 of 12417 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,rf10,micromlgen,mismatch,0.990980107916566,112 of 12417 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,rf50,emlearn,mismatch,0.9976644922283966,29 of 12417 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,rf50,micromlgen,mismatch,0.9977450269791415,28 of 12417 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,svc,micromlgen,mismatch,0.9900942256583716,123 of 12417 samples,micromlgen_svc_intercept_sign,,pilot/host_mismatch_emulation.py
+agreement,,occupancy,xgb,m2cgen,mismatch,0.9997583957477651,3 of 12417 samples,xgb_threshold_ties,,pilot/xgboost_threshold_ties.py
+agreement,,smoke,dt10,emlearn,mismatch,0.999893549073877,2 of 18788 samples,emlearn_threshold_6_decimals,,pilot/host_mismatch_emulation.py
+agreement,,smoke,dt5,emlearn,mismatch,0.999893549073877,2 of 18788 samples,emlearn_threshold_6_decimals,,pilot/host_mismatch_emulation.py
+agreement,,smoke,gnb,emlearn,mismatch,0.9546519054715776,852 of 18788 samples,emlearn_gnb_q16_overflow,,pilot/gnb_emlearn_q16.py (emulation within 0.6 points of host agreement)
+agreement,,smoke,gnb,micromlgen,mismatch,0.16420055354481583,15703 of 18788 samples,micromlgen_gnb_formula,,pilot/host_mismatch_emulation.py
+agreement,,smoke,rf50,emlearn,mismatch,0.999201618054077,15 of 18788 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,smoke,rf50,micromlgen,mismatch,0.9993080689802001,13 of 18788 samples,rf_hard_voting,,pilot/host_mismatch_emulation.py
+agreement,,smoke,svc,micromlgen,mismatch,0.813338301043219,3507 of 18788 samples,micromlgen_svc_intercept_sign,,pilot/host_mismatch_emulation.py
+agreement,,smoke,xgb,m2cgen,mismatch,0.9997870981477539,4 of 18788 samples,xgb_threshold_ties,,pilot/xgboost_threshold_ties.py
+build,esp32_160,gasdrift,svc,m2cgen,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_240,gasdrift,svc,m2cgen,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32c3_160,gasdrift,svc,m2cgen,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_160,gasdrift,svc,m2cgen,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_240,gasdrift,svc,m2cgen,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_160,gasdrift,svc,m2cgen_float,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_240,gasdrift,svc,m2cgen_float,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32c3_160,gasdrift,svc,m2cgen_float,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_160,gasdrift,svc,m2cgen_float,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_240,gasdrift,svc,m2cgen_float,build_timeout,,recorded by bench.run in gasdrift__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_160,gasdrift,svc,micromlgen,too_large,,recorded by bench.run in gasdrift__svc__micromlgen.skip,region_overflow,,size.csv detail
+build,esp32_240,gasdrift,svc,micromlgen,too_large,,recorded by bench.run in gasdrift__svc__micromlgen.skip,region_overflow,,size.csv detail
+build,esp32c3_160,gasdrift,svc,micromlgen,too_large,,recorded by bench.run in gasdrift__svc__micromlgen.skip,region_overflow,,size.csv detail
+build,esp32s3_160,gasdrift,svc,micromlgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_240,gasdrift,svc,micromlgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_160,har,rf50,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_240,har,rf50,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_160,har,rf50,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_240,har,rf50,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_160,har,rf50,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_240,har,rf50,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_160,har,rf50,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_240,har,rf50,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_160,har,svc,m2cgen,build_timeout,,recorded by bench.run in har__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_240,har,svc,m2cgen,build_timeout,,recorded by bench.run in har__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32c3_160,har,svc,m2cgen,build_timeout,,recorded by bench.run in har__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_160,har,svc,m2cgen,build_timeout,,recorded by bench.run in har__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_240,har,svc,m2cgen,build_timeout,,recorded by bench.run in har__svc__m2cgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_160,har,svc,m2cgen_float,build_timeout,,recorded by bench.run in har__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_240,har,svc,m2cgen_float,build_timeout,,recorded by bench.run in har__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32c3_160,har,svc,m2cgen_float,build_timeout,,recorded by bench.run in har__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_160,har,svc,m2cgen_float,build_timeout,,recorded by bench.run in har__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_240,har,svc,m2cgen_float,build_timeout,,recorded by bench.run in har__svc__m2cgen_float.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_160,har,svc,micromlgen,build_timeout,,recorded by bench.run in har__svc__micromlgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_240,har,svc,micromlgen,build_timeout,,recorded by bench.run in har__svc__micromlgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32c3_160,har,svc,micromlgen,build_timeout,,recorded by bench.run in har__svc__micromlgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_160,har,svc,micromlgen,build_timeout,,recorded by bench.run in har__svc__micromlgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32s3_240,har,svc,micromlgen,build_timeout,,recorded by bench.run in har__svc__micromlgen.skip (no result after 900 s),build_timeout,,size.csv
+build,esp32_160,smoke,svc,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_240,smoke,svc,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_160,smoke,svc,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_240,smoke,svc,m2cgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_160,smoke,svc,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_240,smoke,svc,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_160,smoke,svc,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_240,smoke,svc,m2cgen_float,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_160,smoke,svc,micromlgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32_240,smoke,svc,micromlgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_160,smoke,svc,micromlgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
+build,esp32s3_240,smoke,svc,micromlgen,literal_range,,dangerous relocation: l32r: literal target out of range,xtensa_literal_range,ok,size.csv detail; litpools rebuild
